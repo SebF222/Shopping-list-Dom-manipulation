@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <form id="Form">
+        <h1>Shopping List</h1>
+        <div class="mb-1">
+            <label for="item-input"
+            class="form-label">Adding items</label>
+            <input type="text" id="item-input" class="form-control">
+        </div>
+        <div>
+        <button type="submit" id="add-btn">Add Item</button>
+        <button type="button" id="clear-btn">Clear Completed</button>
+        <button type="button" id="remove-prev-btn">Delete Prev</button>
+        </div>
+    </form>
+
+    <ul id="shopping-list"></ul>
+        <div id="stats">
+            <span class="stat-label">Total: </span>
+            <span class="stat-value" id="total-count">0</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">Completed: </span>
+            <span class="stat-value" id="completed-count">0</span>
+        </div>
+        <div class="remaining-item-count">
+            <span class="stat-label">Remaining: </span>
+            <span class="stat-value" id="remaining-count">0</span>
+        </div>
+        
+
+    <script src="scripts.js"></script>
+</body>
+</html>
